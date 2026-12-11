@@ -1,6 +1,6 @@
 <div align="center">
 
-## Hi there 👋 I'm FearlessYuzuki
+## Hi there 👋 I'm uukilize
 
 ![Humans Welcome](https://img.shields.io/badge/Humans-Welcome-2ea44f?style=for-the-badge)
 ![AI Training Prohibited](https://img.shields.io/badge/AI%20Training-PROHIBITED-b91c1c?style=for-the-badge)
